@@ -137,19 +137,19 @@ const donutCitta = generatePieSvg([
   { value: 2277, color: '#009fe3' }
 ], 100);
 
-// Matomo Nov 2026 Sources & Devices Charts
+// Matomo Nov 2026 Sources & Devices Charts (Segmento Italy /it/ id=22 depurato)
 const donutSources = generatePieSvg([
-  { value: 15044, color: '#0b3353' },
-  { value: 5101, color: '#009fe3' },
-  { value: 3920, color: '#88bf3a' },
-  { value: 338, color: '#f5a623' },
-  { value: 161, color: '#7ab5db' }
+  { value: 8238, color: '#0b3353' },
+  { value: 5301, color: '#009fe3' },
+  { value: 4079, color: '#88bf3a' },
+  { value: 341, color: '#f5a623' },
+  { value: 169, color: '#7ab5db' }
 ], 110);
 
 const donutDevices = generatePieSvg([
-  { value: 15867, color: '#0b3353' },
-  { value: 8390, color: '#88bf3a' },
-  { value: 272, color: '#009fe3' }
+  { value: 9175, color: '#0b3353' },
+  { value: 8634, color: '#88bf3a' },
+  { value: 284, color: '#009fe3' }
 ], 110);
 
 // Expert Partners Web 5-Month Bar Chart (Lug - Nov 2026, idSite=8)
@@ -273,7 +273,7 @@ ${headerBand('SUMMARY', 'Panoramica Canali Digital - Novembre 2026', 'REPORT MEN
 
       <div class="page-content" id="page-content-2">
         <div class="drag-block comm-box" style="background: #eef6fc; border-left: 4.5px solid var(--color-cyan); padding: 12px 18px; font-size: 12px; color: #1c3d5a;" draggable="false">
-          Il mese di <strong>novembre 2026</strong> conferma una forte espansione di traffico e interazioni: su <strong>LinkedIn</strong> spiccano gli eventi live (Making Cosmetics, Ecomondo, FiEurope) e l'accelerazione di <strong>Expert Partners (+25.8% impression)</strong>; l'<strong>Email Marketing</strong> tocca <strong>99.209 email consegnate</strong> con <strong>2.553 clic unici (+216.75%)</strong>; sul <strong>Sito Web (/it/)</strong> le visite salgono a <strong>24.564 (+53.28%)</strong> con <strong>52.734 pagine viste (+31.81%)</strong>.
+          Il mese di <strong>novembre 2026</strong> conferma una forte espansione di traffico e interazioni: su <strong>LinkedIn</strong> spiccano gli eventi live (Making Cosmetics, Ecomondo, FiEurope) e l'accelerazione di <strong>Expert Partners (+25.8% impression)</strong>; l'<strong>Email Marketing</strong> tocca <strong>99.209 email consegnate</strong> con <strong>2.553 clic unici (+216.75%)</strong>; sul <strong>Sito Web (/it/ depurato)</strong> le visite salgono a <strong>18.128 (+57.84%)</strong> con <strong>29.885 pagine viste (+32.97%)</strong>.
         </div>
 
         <!-- 3 KPI Highlights Row -->
@@ -290,8 +290,8 @@ ${headerBand('SUMMARY', 'Panoramica Canali Digital - Novembre 2026', 'REPORT MEN
           </div>
           <div class="card card-orange" style="text-align:center; padding:12px;">
             <div style="font-size:10px; font-weight:800; color:#556980; text-transform:uppercase;">SITO WEB VISITE (/IT/)</div>
-            <div style="font-size:26px; font-weight:900; color:var(--color-primary); margin:2px 0;">24.564</div>
-            <span class="trend-pill trend-up">+53.28% vs Ott</span>
+            <div style="font-size:26px; font-weight:900; color:var(--color-primary); margin:2px 0;">18.128</div>
+            <span class="trend-pill trend-up">+57.84% vs Ott depurato</span>
           </div>
         </div>
 
@@ -379,7 +379,7 @@ ${headerBand('SUMMARY', 'Panoramica Canali Digital - Novembre 2026', 'REPORT MEN
           <table class="data-table">
             <thead>
               <tr>
-                <th>Metrica (Matomo Segmento /it/)</th>
+                <th>Metrica (Matomo Segmento /it/ Depurato)</th>
                 <th class="num">Ottobre</th>
                 <th class="num">Novembre</th>
                 <th class="num">Variazione</th>
@@ -389,23 +389,23 @@ ${headerBand('SUMMARY', 'Panoramica Canali Digital - Novembre 2026', 'REPORT MEN
             <tbody>
               <tr class="highlight-row">
                 <td>Visite</td>
-                <td class="num">16.026</td>
-                <td class="num"><b>24.564</b></td>
-                <td class="num"><span class="trend-pill trend-up">+53.28%</span></td>
+                <td class="num">11.485</td>
+                <td class="num"><b>18.128</b></td>
+                <td class="num"><span class="trend-pill trend-up">+57.84%</span></td>
                 <td style="text-align:center; color:#2e7d32; font-weight:800;">✓</td>
               </tr>
               <tr>
                 <td>Azioni per visita</td>
-                <td class="num">4.3</td>
-                <td class="num"><b>3.5</b></td>
-                <td class="num"><span class="trend-pill trend-neutral">-18.60%</span></td>
+                <td class="num">3.6</td>
+                <td class="num"><b>2.6</b></td>
+                <td class="num"><span class="trend-pill trend-neutral">-27.78%</span></td>
                 <td style="text-align:center; color:#2e7d32; font-weight:800;">✓</td>
               </tr>
               <tr>
                 <td>Bounce rate</td>
-                <td class="num">28.0%</td>
-                <td class="num"><b>41.0%</b></td>
-                <td class="num"><span class="trend-pill trend-neutral">+13.0 pt</span></td>
+                <td class="num">37.0%</td>
+                <td class="num"><b>56.0%</b></td>
+                <td class="num"><span class="trend-pill trend-neutral">+19.0 pt</span></td>
                 <td style="text-align:center; color:#f5a623; font-weight:800;">•</td>
               </tr>
             </tbody>
@@ -925,31 +925,31 @@ ${headerBand('WEBSITE: OVERVIEW &amp; AVANZAMENTO', 'Panoramica Traffico (rileva
         <div class="grid-4 drag-block" draggable="false">
           <div class="card" style="text-align:center; padding:10px;">
             <div style="font-size:9.5px; font-weight:800; color:#556980; text-transform:uppercase;">Visite Totali</div>
-            <div style="font-size:22px; font-weight:900; color:var(--color-primary); margin-top:2px;">24.564</div>
-            <span class="trend-pill trend-up">+53.28% vs Ott</span>
+            <div style="font-size:22px; font-weight:900; color:var(--color-primary); margin-top:2px;">18.128</div>
+            <span class="trend-pill trend-up">+57.84% vs Ott depurato</span>
           </div>
           <div class="card" style="text-align:center; padding:10px;">
             <div style="font-size:9.5px; font-weight:800; color:#556980; text-transform:uppercase;">Visualizzazioni</div>
-            <div style="font-size:22px; font-weight:900; color:var(--color-primary); margin-top:2px;">52.734</div>
-            <span class="trend-pill trend-up">+31.81% Pagine Viste</span>
+            <div style="font-size:22px; font-weight:900; color:var(--color-primary); margin-top:2px;">29.885</div>
+            <span class="trend-pill trend-up">+32.97% Pagine Viste</span>
           </div>
           <div class="card" style="text-align:center; padding:10px;">
             <div style="font-size:9.5px; font-weight:800; color:#556980; text-transform:uppercase;">Durata Media</div>
-            <div style="font-size:22px; font-weight:900; color:var(--color-primary); margin-top:2px;">1m 45s</div>
-            <span class="trend-pill trend-neutral">3.5 Azioni / Visita</span>
+            <div style="font-size:22px; font-weight:900; color:var(--color-primary); margin-top:2px;">2m 00s</div>
+            <span class="trend-pill trend-neutral">2.6 Azioni / Visita</span>
           </div>
           <div class="card" style="text-align:center; padding:10px;">
             <div style="font-size:9.5px; font-weight:800; color:#556980; text-transform:uppercase;">Bounce Rate</div>
-            <div style="font-size:22px; font-weight:900; color:var(--color-primary); margin-top:2px;">41.0%</div>
-            <span class="trend-pill trend-neutral">+13.0 pt vs Ott</span>
+            <div style="font-size:22px; font-weight:900; color:var(--color-primary); margin-top:2px;">56.0%</div>
+            <span class="trend-pill trend-neutral">+19.0 pt vs Ott</span>
           </div>
         </div>
 
         <!-- SEZIONE 1: CONFRONTO MENSILE TRAFFICO SITO -->
         <div class="card card-green drag-block" style="padding:12px 16px;" draggable="false">
           <div style="font-size:12px; font-weight:800; color:var(--color-primary); margin-bottom:8px; display:flex; justify-content:space-between; align-items:center;">
-            <span>CONFRONTO PERFORMANCE MENSILE (Ottobre vs Novembre)</span>
-            <span style="font-size:10.5px; color:#2e7d32; font-weight:700;">Dati Matomo Analytics (Segmento /it/)</span>
+            <span>CONFRONTO PERFORMANCE MENSILE (Ottobre vs Novembre Depurati)</span>
+            <span style="font-size:10.5px; color:#2e7d32; font-weight:700;">Dati Matomo Analytics (Segmento Italy /it/ id=22)</span>
           </div>
 
           <div class="grid-2" style="gap:12px; align-items:center;">
@@ -965,27 +965,27 @@ ${headerBand('WEBSITE: OVERVIEW &amp; AVANZAMENTO', 'Panoramica Traffico (rileva
               <tbody>
                 <tr class="highlight-row">
                   <td><b>Visite Totali</b></td>
-                  <td class="num">16.026</td>
-                  <td class="num"><b>24.564</b></td>
-                  <td class="num"><span class="trend-pill trend-up">+53.28%</span></td>
+                  <td class="num">11.485</td>
+                  <td class="num"><b>18.128</b></td>
+                  <td class="num"><span class="trend-pill trend-up">+57.84%</span></td>
                 </tr>
                 <tr>
                   <td><b>Azioni / Visita</b></td>
-                  <td class="num">4.3</td>
-                  <td class="num"><b>3.5</b></td>
-                  <td class="num"><span class="trend-pill trend-neutral">-18.60%</span></td>
+                  <td class="num">3.6</td>
+                  <td class="num"><b>2.6</b></td>
+                  <td class="num"><span class="trend-pill trend-neutral">-27.78%</span></td>
                 </tr>
                 <tr>
                   <td><b>Bounce rate</b></td>
-                  <td class="num">28.0%</td>
-                  <td class="num"><b>41.0%</b></td>
-                  <td class="num"><span class="trend-pill trend-neutral">+13.0 pt</span></td>
+                  <td class="num">37.0%</td>
+                  <td class="num"><b>56.0%</b></td>
+                  <td class="num"><span class="trend-pill trend-neutral">+19.0 pt</span></td>
                 </tr>
                 <tr>
                   <td><b>Pagine Viste Totali</b></td>
-                  <td class="num">40.007</td>
-                  <td class="num"><b>52.734</b></td>
-                  <td class="num"><span class="trend-pill trend-up">+31.81%</span></td>
+                  <td class="num">22.475</td>
+                  <td class="num"><b>29.885</b></td>
+                  <td class="num"><span class="trend-pill trend-up">+32.97%</span></td>
                 </tr>
               </tbody>
             </table>
@@ -993,7 +993,7 @@ ${headerBand('WEBSITE: OVERVIEW &amp; AVANZAMENTO', 'Panoramica Traffico (rileva
             <div style="background:#f4fbf6; border-left:4px solid var(--color-green); padding:10px 12px; border-radius:6px; font-size:11px; line-height:1.4;">
               <strong>Key Takeaway sul Traffico:</strong>
               <div style="margin-top:3px; color:#2c4058;">
-                Novembre segna una forte accelerazione dei volumi: <strong>24.564 visite (+53.28%)</strong> e <strong>52.734 pagine viste (+31.81%)</strong>. Il picco è spinto dalle campagne DEM e dal calendario corsi MxNS Training (8.448 hit), oltre a un aumento di accessi automatici su URL tecnici che spiega il rialzo del bounce rate al 41%.
+                Sul perimetro depurato (esclusi URL tecnici/bot), novembre cresce del <strong>+57.84% nelle visite (18.128)</strong> e del <strong>+32.97% nelle pagine viste (29.885)</strong>. Il boom delle <strong>Campagne DEM (5.301 visite)</strong> e l'atterraggio diretto sul calendario corsi MxNS Training spiegano il bounce rate al 56%.
               </div>
             </div>
           </div>
@@ -1058,11 +1058,11 @@ ${headerBand('WEBSITE: SORGENTI, DISPOSITIVI &amp; TOP PAGINE', 'Canali di Acqui
             <div class="chart-box" style="margin-top:2px; gap:12px;">
               ${donutSources}
               <div class="chart-legend" style="flex:1; font-size:10.5px;">
-                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#0b3353;"></div><span>Ingressi Diretti</span></div><span class="legend-val">15.044 (61.2%)</span></div>
-                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#009fe3;"></div><span>Campagne (UTM)</span></div><span class="legend-val">5.101 (20.8%)</span></div>
-                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#88bf3a;"></div><span>Motori Ricerca</span></div><span class="legend-val">3.920 (16.0%)</span></div>
-                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#f5a623;"></div><span>Siti Referenti</span></div><span class="legend-val">338 (1.4%)</span></div>
-                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#7ab5db;"></div><span>AI &amp; Social</span></div><span class="legend-val">161 (0.7%)</span></div>
+                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#0b3353;"></div><span>Ingressi Diretti</span></div><span class="legend-val">8.238 (45.4%)</span></div>
+                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#009fe3;"></div><span>Campagne (UTM)</span></div><span class="legend-val">5.301 (29.2%)</span></div>
+                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#88bf3a;"></div><span>Motori Ricerca</span></div><span class="legend-val">4.079 (22.5%)</span></div>
+                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#f5a623;"></div><span>Siti Referenti</span></div><span class="legend-val">341 (1.9%)</span></div>
+                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#7ab5db;"></div><span>AI &amp; Social</span></div><span class="legend-val">169 (0.9%)</span></div>
               </div>
             </div>
           </div>
@@ -1073,9 +1073,9 @@ ${headerBand('WEBSITE: SORGENTI, DISPOSITIVI &amp; TOP PAGINE', 'Canali di Acqui
             <div class="chart-box" style="margin-top:2px; gap:12px;">
               ${donutDevices}
               <div class="chart-legend" style="flex:1; font-size:10.5px;">
-                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#0b3353;"></div><span>Desktop</span></div><span class="legend-val">15.867 (64.6%)</span></div>
-                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#88bf3a;"></div><span>Smartphone / Phablet</span></div><span class="legend-val">8.390 (34.2%)</span></div>
-                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#009fe3;"></div><span>Tablet</span></div><span class="legend-val">272 (1.1%)</span></div>
+                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#0b3353;"></div><span>Desktop</span></div><span class="legend-val">9.175 (50.6%)</span></div>
+                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#88bf3a;"></div><span>Smartphone / Phablet</span></div><span class="legend-val">8.634 (47.6%)</span></div>
+                <div class="legend-item" style="gap:8px; white-space:nowrap;"><div class="legend-left"><div class="legend-dot" style="background:#009fe3;"></div><span>Tablet</span></div><span class="legend-val">284 (1.6%)</span></div>
               </div>
             </div>
           </div>
@@ -1085,7 +1085,7 @@ ${headerBand('WEBSITE: SORGENTI, DISPOSITIVI &amp; TOP PAGINE', 'Canali di Acqui
         <div class="card card-hero drag-block" style="padding: 11px 14px;" draggable="false">
           <div style="font-size:11.5px; font-weight:800; color:var(--color-primary); margin-bottom:6px; display:flex; justify-content:space-between; align-items:center;">
             <span>TOP 10 PAGINE PIÙ VISITATE (Dati Ufficiali Matomo Novembre 2026)</span>
-            <span style="font-size:10px; color:var(--color-cyan); font-weight:700;">52.734 Visualizzazioni Totali</span>
+            <span style="font-size:10px; color:var(--color-cyan); font-weight:700;">29.885 Visualizzazioni Totali</span>
           </div>
           <div class="grid-2" style="gap:10px;">
             <table class="data-table" style="font-size:10px;">
@@ -1129,7 +1129,7 @@ ${headerBand('WEBSITE: SORGENTI, DISPOSITIVI &amp; TOP PAGINE', 'Canali di Acqui
         <!-- BOTTOM: COMMENTARY BOXES -->
         <div class="grid-2 drag-block" draggable="false">
           <div class="comm-box" style="font-size:11px; padding:9px 13px;">
-            <strong>Esplosione Campagne (20.8%) &amp; AI Assistants:</strong> Le visite tracciate da <strong>Campagne UTM</strong> salgono a <strong>5.101</strong> (20.8% del traffico), affiancate da <strong>103 visite da AI Assistants</strong> (+611 azioni) e da una forte quota Mobile/Phablet al 34.2%.
+            <strong>Esplosione Campagne (29.2%) &amp; Mobile (47.6%):</strong> Le visite da <strong>Campagne UTM</strong> salgono a <strong>5.301</strong> (29.2% del traffico), affiancate da <strong>111 visite da AI Assistants</strong> (+659 azioni) e da una quota Mobile/Phablet al 47.6%.
           </div>
           <div class="comm-box" style="border-left-color:var(--color-green); font-size:11px; padding:9px 13px;">
             <strong>Traino Formazione &amp; Contatti:</strong> Il <strong>Calendario Corsi MxNS Training</strong> balza al 2° posto assoluto con <strong>8.448 visualizzazioni</strong>, mentre <code>/contact/</code> mantiene un'ottima permanenza media di 1m 35s (886 vis.).
@@ -1269,7 +1269,7 @@ ${headerBand('website: CONVERSIONI &amp; E-COMMERCE', 'Richieste da Sito Web, Mo
             </div>
             <div style="background:#f4f8fc; border:1px solid #d0e3f2; border-radius:6px; padding:6px 8px; text-align:center;">
               <div style="font-size:9px; color:#556980; font-weight:800;">VISITE CONVERTITE</div>
-              <div style="font-size:17px; font-weight:900; color:var(--color-cyan);">263 (269 Conv.)</div>
+              <div style="font-size:17px; font-weight:900; color:var(--color-cyan);">293 (299 Conv.)</div>
             </div>
           </div>
 
@@ -1381,7 +1381,7 @@ ${headerBand('website: CONVERSIONI &amp; E-COMMERCE', 'Richieste da Sito Web, Mo
         </div>
 
         <div class="comm-box drag-block" style="font-size:11.5px;" draggable="false">
-          <strong>Sintesi Conversioni:</strong> A novembre i moduli contatto raggiungono <strong>91 richieste qualificate</strong> (Food 28, Environment 12, P&amp;H 8, Pharma 7, Cosmetics 6) con <strong>263 visite convertite</strong> su Matomo. Su <strong>Mxns Shop</strong>, i pacchetti <em>PFAS</em> continuano a guidare il fatturato (<strong>€1.472,54</strong> su 7 ordini, raggiungendo 90 ordini YTD).
+          <strong>Sintesi Conversioni:</strong> A novembre i moduli contatto raggiungono <strong>91 richieste qualificate</strong> (Food 28, Environment 12, P&amp;H 8, Pharma 7, Cosmetics 6) con <strong>293 visite convertite</strong> su Matomo. Su <strong>Mxns Shop</strong>, i pacchetti <em>PFAS</em> continuano a guidare il fatturato (<strong>€1.472,54</strong> su 7 ordini, raggiungendo 90 ordini YTD).
         </div>
       </div>
 
@@ -1426,20 +1426,20 @@ ${headerBand('WEBSITE: COPERTURA GEOGRAFICA', 'Distribuzione Geografica Utenti &
               </tr>
             </thead>
             <tbody>
-              <tr class="highlight-row"><td><b>Milano, Lombardia</b></td><td>Italia</td><td class="num">1.747</td><td class="num">2.6</td><td class="num">56.4%</td></tr>
-              <tr><td><b>Roma, Lazio</b></td><td>Italia</td><td class="num">734</td><td class="num">2.8</td><td class="num">47.5%</td></tr>
-              <tr><td><b>Bologna, Emilia-Romagna</b></td><td>Italia</td><td class="num">580</td><td class="num">2.1</td><td class="num">59.0%</td></tr>
-              <tr><td><b>Torino, Piemonte</b></td><td>Italia</td><td class="num">514</td><td class="num">2.2</td><td class="num">58.4%</td></tr>
-              <tr><td><b>Padova, Veneto</b></td><td>Italia</td><td class="num">426</td><td class="num">3.4</td><td class="num">43.0%</td></tr>
-              <tr class="highlight-row"><td><b>Romano d'Ezzelino / Area Bassano, Veneto</b></td><td>Italia</td><td class="num">355</td><td class="num"><b>5.2</b></td><td class="num"><b>22.3%</b></td></tr>
-              <tr><td><b>Firenze, Toscana</b></td><td>Italia</td><td class="num">281</td><td class="num">3.6</td><td class="num">40.2%</td></tr>
-              <tr><td><b>Vicenza, Veneto</b></td><td>Italia</td><td class="num">198</td><td class="num">2.8</td><td class="num">45.5%</td></tr>
+              <tr class="highlight-row"><td><b>Milano, Lombardia</b></td><td>Italia</td><td class="num">1.834</td><td class="num">2.6</td><td class="num">55.7%</td></tr>
+              <tr><td><b>Roma, Lazio</b></td><td>Italia</td><td class="num">774</td><td class="num">2.8</td><td class="num">47.2%</td></tr>
+              <tr><td><b>Bologna, Emilia-Romagna</b></td><td>Italia</td><td class="num">609</td><td class="num">2.1</td><td class="num">59.6%</td></tr>
+              <tr><td><b>Torino, Piemonte</b></td><td>Italia</td><td class="num">545</td><td class="num">2.2</td><td class="num">58.3%</td></tr>
+              <tr><td><b>Padova, Veneto</b></td><td>Italia</td><td class="num">441</td><td class="num">3.4</td><td class="num">42.6%</td></tr>
+              <tr class="highlight-row"><td><b>Romano d'Ezzelino / Area Bassano, Veneto</b></td><td>Italia</td><td class="num">385</td><td class="num"><b>5.1</b></td><td class="num"><b>22.6%</b></td></tr>
+              <tr><td><b>Firenze, Toscana</b></td><td>Italia</td><td class="num">292</td><td class="num">3.6</td><td class="num">39.4%</td></tr>
+              <tr><td><b>Vicenza, Veneto</b></td><td>Italia</td><td class="num">207</td><td class="num">2.9</td><td class="num">44.9%</td></tr>
             </tbody>
           </table>
         </div>
 
         <div class="comm-box drag-block" style="border-left-color:var(--color-green); font-size:11.5px;" draggable="false">
-          <strong>Distribuzione Territoriale:</strong> A livello regionale la <strong>Lombardia (3.201 visite)</strong> e il <strong>Veneto (2.323 visite)</strong> guidano gli accessi nazionali, seguiti da <strong>Emilia-Romagna (1.236)</strong>, <strong>Piemonte (835)</strong> e <strong>Lazio (814)</strong>. Massima qualità di navigazione nell'area di Bassano/Resana (<strong>5.2 azioni/visita</strong>, bounce 22.3%) e a Firenze (3.6 azioni/visita).
+          <strong>Distribuzione Territoriale:</strong> A livello regionale la <strong>Lombardia (3.366 visite)</strong> e il <strong>Veneto (2.451 visite)</strong> guidano gli accessi nazionali, seguiti da <strong>Emilia-Romagna (1.303)</strong>, <strong>Piemonte (878)</strong> e <strong>Lazio (858)</strong>. Massima qualità di navigazione nell'area di Bassano/Resana (<strong>5.1 azioni/visita</strong>, bounce 22.6%) e a Firenze (3.6 azioni/visita).
         </div>
       </div>
 
@@ -1546,10 +1546,10 @@ ${headerBand('RECAP &amp; CONCLUSION', 'Sintesi Strategica dei Risultati Digital
         <div class="card card-hero drag-block" style="padding: 13px 16px;" draggable="false">
           <div style="font-size:12px; font-weight:800; color:var(--color-primary); margin-bottom:8px;">KEY TAKEAWAYS DI NOVEMBRE 2026</div>
           <div style="display:flex; flex-direction:column; gap:8px; font-size:11.5px; line-height:1.45; color:#2c4058;">
-            <div>• <strong>Traffico web &amp; Formazione in forte espansione:</strong> Il portale <code>/it/</code> raggiunge <strong>24.564 visite (+53.28%)</strong> e <strong>52.734 pagine viste (+31.81%)</strong>, trainato dalle campagne DEM e dal calendario corsi MxNS Training (8.448 hit).</div>
+            <div>• <strong>Traffico web &amp; Formazione in forte espansione:</strong> Sul segmento <code>/it/</code> depurato, il portale raggiunge <strong>18.128 visite (+57.84%)</strong> e <strong>29.885 pagine viste (+32.97%)</strong>, trainato dalle campagne DEM e dal calendario corsi MxNS Training (8.448 hit).</div>
             <div>• <strong>Exploit clic Email Marketing (+216.7%):</strong> Con <strong>99.209 email consegnate</strong> e <strong>15.376 aperture uniche</strong>, i clic unici triplicano a <strong>2.553</strong> grazie a webinar verticali (LCA, E&amp;L) e fiere (Marca).</div>
             <div>• <strong>LinkedIn trainato da Fiere &amp; Expert Partners:</strong> Ottimo engagement su <em>Making Cosmetics</em> (7.255 imp), <em>Ecomondo</em> (5.304 imp, 56.6% eng) e <em>FiEurope</em> (3.451 imp); la pagina <strong>Expert Partners</strong> cresce del <strong>+25.8%</strong> su LinkedIn (13.349 imp) e del <strong>+20.2%</strong> sul web (560 vis.).</div>
-            <div>• <strong>Lead Generation &amp; E-Commerce solidi:</strong> <strong>91 moduli contatto qualificati</strong> (499 cumulati Lug–Nov), 263 visite convertite su Matomo e <strong>€1.472,54 di fatturato su Mxns Shop</strong> (90 ordini YTD).</div>
+            <div>• <strong>Lead Generation &amp; E-Commerce solidi:</strong> <strong>91 moduli contatto qualificati</strong> (499 cumulati Lug–Nov), 293 visite convertite su Matomo e <strong>€1.472,54 di fatturato su Mxns Shop</strong> (90 ordini YTD).</div>
           </div>
         </div>
 
