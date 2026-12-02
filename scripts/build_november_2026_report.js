@@ -333,37 +333,37 @@ ${headerBand('SUMMARY', 'Panoramica Canali Digital - Ottobre 2026', 'REPORT MENS
 
       <div class="page-content" id="page-content-2">
         <div class="drag-block comm-box" style="background: #eef6fc; border-left: 4.5px solid var(--color-cyan); padding: 12px 18px; font-size: 12px; color: #1c3d5a;" draggable="false">
-          Il mese di <strong>ottobre 2026</strong> segna un'ulteriore accelerazione su tutti i presidi digitali aziendali rispetto a settembre: forte balzo delle impression su LinkedIn (<strong>+63.09%</strong>), oltre il doppio dei volumi email recapitati e letti (<strong>96.942 consegnate</strong>, +118.84% aperture uniche) e netta espansione del traffico web (<strong>16.026 visite</strong>, +38.01% con bounce rate in discesa al 28.0%).
+          Il mese di <strong>novembre 2026</strong> consolida i tre presidi digitali principali: su <strong>LinkedIn</strong> la pagina aziendale totalizza <strong>65.848 impressioni (+23.7%)</strong> e <strong>+434 follower</strong>, su <strong>SendGrid</strong> vengono consegnate <strong>98.964 email (+2.09%)</strong> con <strong>15.112 aperture uniche</strong>, e il <strong>Sito Web (Matomo)</strong> raggiunge <strong>18.128 visite (+57.84% vs Ottobre depurato)</strong>.
         </div>
 
         <!-- 3 KPI Highlights Row -->
         <div class="grid-3 drag-block" draggable="false">
           <div class="card card-hero" style="text-align:center; padding:12px;">
             <div style="font-size:10px; font-weight:800; color:#556980; text-transform:uppercase;">LINKEDIN IMPRESSION</div>
-            <div style="font-size:26px; font-weight:900; color:var(--color-primary); margin:2px 0;">87.856</div>
-            <span class="trend-pill trend-up">+63.09% vs Set</span>
+            <div style="font-size:26px; font-weight:900; color:var(--color-primary); margin:2px 0;">65.848</div>
+            <span class="trend-pill trend-up">+23.7% (1–30 Nov)</span>
           </div>
           <div class="card card-green" style="text-align:center; padding:12px;">
             <div style="font-size:10px; font-weight:800; color:#556980; text-transform:uppercase;">EMAIL APERTURE UNICHE</div>
-            <div style="font-size:26px; font-weight:900; color:var(--color-primary); margin:2px 0;">15.844</div>
-            <span class="trend-pill trend-up">+118.84% vs Set</span>
+            <div style="font-size:26px; font-weight:900; color:var(--color-primary); margin:2px 0;">15.112</div>
+            <span class="trend-pill trend-up">98.964 consegnate (+2.1%)</span>
           </div>
           <div class="card card-orange" style="text-align:center; padding:12px;">
             <div style="font-size:10px; font-weight:800; color:#556980; text-transform:uppercase;">SITO WEB VISITE</div>
-            <div style="font-size:26px; font-weight:900; color:var(--color-primary); margin:2px 0;">16.026</div>
-            <span class="trend-pill trend-up">+38.01% vs Set</span>
+            <div style="font-size:26px; font-weight:900; color:var(--color-primary); margin:2px 0;">18.128</div>
+            <span class="trend-pill trend-up">+57.84% vs Ott*</span>
           </div>
         </div>
 
         <!-- 1. LinkedIn Card -->
         <div class="pill-card drag-block" draggable="false">
-          <div class="pill-badge">Linkedin</div>
+          <div class="pill-badge">Linkedin (Nov 1–30)</div>
           <table class="data-table">
             <thead>
               <tr>
                 <th>Metrica</th>
-                <th class="num">Settembre</th>
                 <th class="num">Ottobre</th>
+                <th class="num">Novembre</th>
                 <th class="num">Variazione</th>
                 <th style="text-align:center; width:45px;">Stato</th>
               </tr>
@@ -371,23 +371,23 @@ ${headerBand('SUMMARY', 'Panoramica Canali Digital - Ottobre 2026', 'REPORT MENS
             <tbody>
               <tr>
                 <td>Nuovi follower</td>
-                <td class="num">466</td>
-                <td class="num"><b>463</b></td>
-                <td class="num"><span class="trend-pill trend-neutral">-0.64%</span></td>
+                <td class="num">463</td>
+                <td class="num"><b>434</b></td>
+                <td class="num"><span class="trend-pill trend-up">+3.1%</span></td>
                 <td style="text-align:center; color:#2e7d32; font-weight:800;">✓</td>
               </tr>
               <tr>
                 <td>Post totali</td>
-                <td class="num">24</td>
-                <td class="num"><b>26</b></td>
-                <td class="num"><span class="trend-pill trend-up">+8.33%</span></td>
-                <td style="text-align:center; color:#2e7d32; font-weight:800;">✓</td>
+                <td class="num">26</td>
+                <td class="num"><b>Dato in arrivo</b></td>
+                <td class="num"><span class="trend-pill trend-neutral">In arrivo</span></td>
+                <td style="text-align:center; color:#888; font-weight:800;">—</td>
               </tr>
               <tr class="highlight-row">
                 <td>Impression totali</td>
-                <td class="num">53.869</td>
-                <td class="num"><b>87.856</b></td>
-                <td class="num"><span class="trend-pill trend-up">+63.09%</span></td>
+                <td class="num">87.856</td>
+                <td class="num"><b>65.848</b></td>
+                <td class="num"><span class="trend-pill trend-up">+23.7%</span></td>
                 <td style="text-align:center; color:#2e7d32; font-weight:800;">✓</td>
               </tr>
             </tbody>
@@ -624,18 +624,18 @@ ${headerBand('LINKEDIN', 'Attività Editoriale, Eventi (Nuovo Lab Resana, CPHI) 
         <div class="grid-3 drag-block" draggable="false">
           <div class="card card-hero" style="text-align:center; padding:10px 12px;">
             <div style="font-size:9.5px; font-weight:800; color:#556980; text-transform:uppercase;">Nuovi Follower</div>
-            <div style="font-size:24px; font-weight:900; color:var(--color-primary); margin:1px 0;">463</div>
-            <span class="trend-pill trend-neutral">-0.64% vs Set (Stabile)</span>
+            <div style="font-size:24px; font-weight:900; color:var(--color-primary); margin:1px 0;">+434</div>
+            <span class="trend-pill trend-up">+3.1% · 48.592 totali</span>
           </div>
           <div class="card card-green" style="text-align:center; padding:10px 12px;">
             <div style="font-size:9.5px; font-weight:800; color:#556980; text-transform:uppercase;">Post Pubblicati</div>
-            <div style="font-size:24px; font-weight:900; color:var(--color-primary); margin:1px 0;">26</div>
-            <span class="trend-pill trend-up">+8.33% vs Set</span>
+            <div style="font-size:16px; font-weight:900; color:var(--color-primary); margin:5px 0;">Dato in arrivo</div>
+            <span class="trend-pill trend-neutral">Novembre 1–30</span>
           </div>
           <div class="card card-orange" style="text-align:center; padding:10px 12px;">
             <div style="font-size:9.5px; font-weight:800; color:#556980; text-transform:uppercase;">Impression Totali</div>
-            <div style="font-size:24px; font-weight:900; color:var(--color-primary); margin:1px 0;">87.856</div>
-            <span class="trend-pill trend-up">+63.09% vs Set</span>
+            <div style="font-size:24px; font-weight:900; color:var(--color-primary); margin:1px 0;">65.848</div>
+            <span class="trend-pill trend-up">+23.7% (1–30 Nov)</span>
           </div>
         </div>
 
@@ -781,7 +781,7 @@ ${footerBand(4)}
 
     <!-- ==================== SLIDE 5: EXPERT PARTNERS ==================== -->
     <div class="page" id="slide-5">
-${headerBand('EXPERT PARTNERS', 'Canali Digital: Pagina LinkedIn &amp; Sezione Web (Ottobre 2026)', 'CONSULTING &amp; TRAINING')}
+${headerBand('EXPERT PARTNERS', 'Canali Digital: Pagina LinkedIn &amp; Sezione Web (Novembre 2026)', 'CONSULTING &amp; TRAINING')}
 
       <div class="page-content" id="page-content-5">
         <!-- EP Hero Header Banner -->
@@ -793,11 +793,11 @@ ${headerBand('EXPERT PARTNERS', 'Canali Digital: Pagina LinkedIn &amp; Sezione W
           <div style="display:flex; gap:10px;">
             <div style="background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); border-radius: 8px; padding: 6px 14px; text-align: center;">
               <div style="font-size: 9.5px; font-weight: 700; color: #ffffff; text-transform: uppercase;">LinkedIn Imp.</div>
-              <div style="font-size: 18px; font-weight: 900; color: #ffffff;">10.998</div>
+              <div style="font-size: 18px; font-weight: 900; color: #ffffff;">13.349</div>
             </div>
             <div style="background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); border-radius: 8px; padding: 6px 14px; text-align: center;">
               <div style="font-size: 9.5px; font-weight: 700; color: #88bf3a; text-transform: uppercase;">Pagine Web</div>
-              <div style="font-size: 18px; font-weight: 900; color: #ffffff;">466</div>
+              <div style="font-size: 18px; font-weight: 900; color: #ffffff;">545</div>
             </div>
           </div>
         </div>
@@ -810,9 +810,9 @@ ${headerBand('EXPERT PARTNERS', 'Canali Digital: Pagina LinkedIn &amp; Sezione W
               <span style="font-size:10px; color:var(--color-cyan); font-weight:700; margin-left:6px;">Trend Trimestrale</span>
             </div>
             <div style="display:flex; gap:5px; flex-shrink:0;">
-              <span class="trend-pill trend-up" style="white-space:nowrap;">+40 Follower (3.452)</span>
-              <span class="trend-pill trend-up" style="white-space:nowrap;">15 Post (+7.1%)</span>
-              <span class="trend-pill trend-neutral" style="white-space:nowrap;">10.998 Views</span>
+              <span class="trend-pill trend-up" style="white-space:nowrap;">+22 follower (3.474)</span>
+              <span class="trend-pill trend-neutral" style="white-space:nowrap;">Post: in arrivo</span>
+              <span class="trend-pill trend-up" style="white-space:nowrap;">13.349 imp (+25.8%)</span>
             </div>
           </div>
 
@@ -821,39 +821,39 @@ ${headerBand('EXPERT PARTNERS', 'Canali Digital: Pagina LinkedIn &amp; Sezione W
               <thead>
                 <tr>
                   <th>Metrica</th>
-                  <th class="num">Agosto</th>
                   <th class="num">Settembre</th>
                   <th class="num">Ottobre</th>
+                  <th class="num">Novembre</th>
                   <th class="num">Trend MoM</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td><b>Nuovi follower</b></td>
-                  <td class="num">38</td>
                   <td class="num">44</td>
-                  <td class="num"><b>40</b></td>
-                  <td class="num"><span class="trend-pill trend-neutral">-9.1%</span></td>
+                  <td class="num">40</td>
+                  <td class="num"><b>22</b></td>
+                  <td class="num"><span class="trend-pill trend-up">+43.6%</span></td>
                 </tr>
                 <tr>
                   <td><b>Post totali</b></td>
-                  <td class="num">8</td>
                   <td class="num">14</td>
-                  <td class="num"><b>15</b></td>
-                  <td class="num"><span class="trend-pill trend-up">+7.1%</span></td>
+                  <td class="num">15</td>
+                  <td class="num"><b>In arrivo</b></td>
+                  <td class="num"><span class="trend-pill trend-neutral">In arrivo</span></td>
                 </tr>
                 <tr class="highlight-row">
                   <td><b>Impressioni</b></td>
-                  <td class="num">14.094</td>
                   <td class="num">19.820</td>
-                  <td class="num"><b>10.998</b></td>
-                  <td class="num"><span class="trend-pill trend-down">-44.5%</span></td>
+                  <td class="num">10.998</td>
+                  <td class="num"><b>13.349</b></td>
+                  <td class="num"><span class="trend-pill trend-up">+25.8%</span></td>
                 </tr>
               </tbody>
             </table>
 
             <div style="background:#f4f8fc; border-left:4px solid var(--color-cyan); padding:10px 12px; border-radius:6px; font-size:11px; line-height:1.4;">
-              <strong>Insight Prestazionale LinkedIn EP:</strong> La pagina showcase cresce a <strong>3.452 follower (+40)</strong> con 15 uscite editoriali (+7.1%). Tra gli articoli più letti spiccano <em>GDO: ecosistema qualità e sicurezza</em> (<strong>1.353 impression</strong>, 70 clic), <em>Richiami alimentari &amp; Gestione Rischio</em> (<strong>1.239</strong>) e <em>Autenticità alimentare</em> (<strong>1.211</strong>).
+              <strong>Expert Partners (1–30 novembre):</strong> <strong>13.349 impressioni (+25.8%)</strong>, <strong>22 nuovi follower (+43.6%)</strong> per un totale di <strong>3.474 follower</strong>. Reazioni 184 (+27.8%), diffusioni post 3 (+62.5%).
             </div>
           </div>
         </div>
@@ -1756,7 +1756,7 @@ ${footerBand(12)}
 
     <!-- ==================== SLIDE 13: RECAP & CONCLUSION ==================== -->
     <div class="page" id="slide-13">
-${headerBand('RECAP', 'Conclusioni Esecutive &amp; Prossimi Passi Strategici (Novembre 2026 • SendGrid &amp; Matomo)', 'EXECUTIVE RECAP')}
+${headerBand('RECAP', 'Conclusioni Esecutive &amp; Prossimi Passi Strategici (Novembre 2026 • LinkedIn, SendGrid &amp; Matomo)', 'EXECUTIVE RECAP')}
 
       <div class="page-content" id="page-content-13">
         <div style="display:flex; flex-direction:column; gap:9px; margin-top:2px;" draggable="false">
@@ -1765,7 +1765,7 @@ ${headerBand('RECAP', 'Conclusioni Esecutive &amp; Prossimi Passi Strategici (No
           </div>
 
           <div class="comm-box drag-block" style="border-left-color:var(--color-cyan); font-size:11.5px;" draggable="false">
-            • <strong>Nuovo record di visibilità su LinkedIn Corporate (+63.09%):</strong> Con 26 post pubblicati e <strong>+463 nuovi follower</strong>, le impression balzano a <strong>87.856</strong> (22.210 clic). Straordinario successo per l'inaugurazione del laboratorio di Resana (16.864 views, eng. 59.1%) e per CPHI Milan 2026 (8.629 views).
+            • <strong>LinkedIn (1–30 novembre):</strong> La pagina aziendale raggiunge <strong>65.848 impressioni (+23.7%)</strong> con <strong>+434 nuovi follower</strong> (48.592 totali). <strong>Expert Partners</strong> registra <strong>13.349 impressioni (+25.8%)</strong> e <strong>+22 nuovi follower</strong> (3.474 totali).
           </div>
 
           <div class="comm-box drag-block" style="border-left-color:var(--color-green); font-size:11.5px;" draggable="false">
